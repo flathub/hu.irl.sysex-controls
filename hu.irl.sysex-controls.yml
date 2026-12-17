@@ -1,6 +1,6 @@
 app-id: hu.irl.sysex-controls
 runtime: org.gnome.Platform
-runtime-version: '50'
+runtime-version: '51'
 sdk: org.gnome.Sdk
 command: sysex-controls
 finish-args:
@@ -20,6 +20,6 @@ modules:
     buildsystem: meson
     sources:
     - type: git
-      url: https://github.com/soyersoyer/sysex-controls
-      tag: v0.2.28
-      commit: 527ff360835350c7d2d69a5c8ce4ffb127a75875
+      url: https://codeberg.org/soyer/sysex-controls
+      tag: v0.2.29
+      commit: 6471b8902daf1357e8a5dd6a6aeaef5184f75001
